@@ -1,0 +1,1 @@
+/usr/bin/c++ -Wl,--dependency-file=CMakeFiles/todo.dir/link.d CMakeFiles/todo.dir/todo_autogen/mocs_compilation.cpp.o CMakeFiles/todo.dir/main.cpp.o -o todo  /usr/lib/libQt6Core.so.6.8.2

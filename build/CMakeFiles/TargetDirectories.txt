@@ -1,0 +1,5 @@
+/home/Igor/Projects/c++/todo_list/build/CMakeFiles/todo.dir
+/home/Igor/Projects/c++/todo_list/build/CMakeFiles/edit_cache.dir
+/home/Igor/Projects/c++/todo_list/build/CMakeFiles/rebuild_cache.dir
+/home/Igor/Projects/c++/todo_list/build/CMakeFiles/todo_autogen_timestamp_deps.dir
+/home/Igor/Projects/c++/todo_list/build/CMakeFiles/todo_autogen.dir
